@@ -1,0 +1,21 @@
+package proj2;
+class A
+{
+	   void show()
+	     {
+	    	 System.out.println("hi");
+	     }
+	     static void look()
+	     {
+	    	 System.out.println("ok"); 
+	     }
+}
+public class Test {
+  
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        A.look();
+        show();
+	}
+
+}

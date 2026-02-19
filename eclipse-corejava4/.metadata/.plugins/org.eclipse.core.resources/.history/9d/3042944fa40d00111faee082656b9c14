@@ -1,0 +1,31 @@
+package pk;
+class P
+{
+	private int x; //instance variable
+	void show()
+	{
+		System.out.println("x value="+x);
+	}
+}
+class C extends P
+{
+	private int y;
+	void disp()
+	{
+		System.out.println("y value="+y);
+	}
+}
+public class SingleInhertiance {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+      C ob=new C();
+      System.out.println(ob.x);
+      System.out.println(ob.y);
+      ob.x=10;
+      ob.y=20;
+      System.out.println(ob.x);
+      System.out.println(ob.y);
+	}
+
+}

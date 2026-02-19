@@ -1,0 +1,11 @@
+package proj2;
+
+public class Test {
+    int x;
+    int y;  //non static variable/memeber   //object variable data 
+	public static void main(String[] args) {
+		Test t=new Test();
+	System.out.println(t.x+" "+t.y);
+			
+	}	
+}

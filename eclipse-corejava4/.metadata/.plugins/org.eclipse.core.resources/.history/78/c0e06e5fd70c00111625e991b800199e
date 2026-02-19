@@ -1,0 +1,17 @@
+package proj2;
+
+public class Test {
+     void show()
+     {
+    	 System.out.println("hi");
+     }
+     static void look()
+     {
+    	 System.out.println("ok"); 
+     }
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+       look();
+	}
+
+}

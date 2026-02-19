@@ -1,0 +1,36 @@
+package proj2;
+class A
+{
+	static
+	{
+	    System.out.println("static block A");	
+	}
+	A()
+	{
+		System.out.println("A constructor ");
+	}
+	{
+		System.out.println("nonstatic block A");
+	}
+}
+public class Test {
+     static 
+     {
+    	 System.out.println("static block TEst");
+     }
+     Test()
+     {
+    	 System.out.println("Test constructor ");
+     }
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("main method ");
+		Test t=new Test();
+		Test t1=new Test();
+	}
+	
+     {
+    	 System.out.println("nonstatic block TEst");
+     }
+
+}
